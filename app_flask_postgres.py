@@ -5089,11 +5089,22 @@ FAQ_PAGE = """
     <h2 id="chapitre11">11. Quand commence la couverture pour le membre actif ?</h2>
     <div class="pge">
         <p>
-        Comme prescrit dans le projet de Statuts et de ROI, la couverture d' un nouveau membre demarre seulement après une periode de probation (ou délai de carence) fixée à six (6) mois. Cette période est cruciale pour l'Association ; elle la met à l'abris d'une tricherie courante appelée "asymetrie d'information" ou "selection adverse" qui, dans le contexte de KM-Kimya, consisterait à faire adhérer à l'Association un malade grave (en phase finale) juste avant son décès afin de lui faire bénéficier de l'aide financière sans avoir contribué au groupe. 
+        Comme prescrit dans le projet de Statuts et de ROI, la couverture d' un nouveau membre demarre seulement après une période de carence différenciée selon l'âge à l'adhésion (ou délai de probation) fixée à six (6) mois. Cette période est cruciale pour l'Association ; elle la met à l'abris d'adhésions opportunistes (tricherie courante appelée "asymetrie d'information" ou "selection adverse") qui, dans le contexte de KM-Kimya, consisterait à faire adhérer à l'Association, par exemple, un malade grave (en phase finale) juste avant son décès afin de lui faire bénéficier de l'aide financière sans avoir contribué à l'action du groupe. 
         </p>
     
         <p>
-        Toutefois, une exception est faite pour les nouveaux membres inscrits durant la période 'pionnière' qui précède l'adoption officielle des Statuts et ROI en Assemblée Générale ; ce premier groupe n'aura pas de temps de probation (délai de carence).  
+        Toutefois, deux exceptions existent
+        <p> 
+        (1) pour les nouveaux membres inscrits durant la période 'pionnière' qui précède l'adoption officielle des Statuts et ROI en Assemblée Générale ; ce premier groupe n'est pas soumis à une période de probation (délai de carence) car ces restrictions n'existaient pas au moment de leur adhésion. Cette exception avait été solemnement actée à l'Assemblée Générale Constitutive. 
+        <p>
+        (2) la deuxième exception concerne les membres séniors agés de plus de 70 ans. Pour eux, la période probatoire est de 24 mois à cause de leur adhésion tardive. Cette différence s'explique par la nécessité de protéger l'équilibre financier de notre mécanisme de solidarité. Les membres plus âgés présentent un risque statistiquement plus élevé de décès à court terme, ce qui pourrait mettre en péril la capacité de l'association à fournir un soutien adéquat à tous ses membres en plus ils n'ont pas eu l'opportunité de contribuer pendant une période suffisante.
+            Ainsi. comme precisé dans le règlement intérieur, il faut noter que :
+        <ul>    
+            <li> L'âge retenu est celui du membre à la date effective de son adhésion.</li>
+            <li> Un membre admis avant 70 ans conserve sa période de carence initiale de 6 mois, même s'il atteint 70 ans pendant cette période.</li>
+            <li> Un membre qui adhère à 70 ans ou plus est soumis à 24 mois de carence.</li>
+            <li> La fin de la carence ne dispense pas le membre de respecter les autres conditions d'accès aux prestations.</li>
+        </ul>
         </p>
     </div>
 
@@ -5126,7 +5137,7 @@ FAQ_PAGE = """
     <div class="pge">
         <p>
         Plusieurs voies sont offertes pour aider l'Association. (1) Vous pouvez faire un don direct (par un des 4 comptes mobile-money publiés, paiement accompagné au besoin d'un message sms explicatif envoyé au même numéro), (2) participer aux événements de sensibilisation, ou proposer votre temps et compétences pour soutenir les activités.
-        Plus pratiquement, nous pouvons citer des exemples concrets d'aide précieuse : (3) aider à faire connaitre l'Association autour de vous pour nous aider à atteindre plus de personnes, (4) nous aider à faire le suivi des paiements des prestations sur terrain en RDC pour nous assurer que les contributions sont bien arrivées et attribuées aux bons destinataires, (5) nous aider à organiser des campagnes de collecte de fonds pour l'appui au fonctionnement administratif et technique de KM-Kimya.
+        Plus pratiquement, nous pouvons citer des exemples concrets d'aide précieuse : (a) aider à faire connaitre l'Association autour de vous pour nous aider à atteindre plus de personnes, (b) nous aider à faire le suivi des paiements des prestations sur terrain en RDC pour nous assurer que les contributions sont bien arrivées et attribuées aux bons destinataires, (3) nous aider à organiser des campagnes de collecte de fonds pour l'appui au fonctionnement administratif et technique de KM-Kimya.
         </p>
         <p>
         Pour des missions spécifiques (de gestion de l'information, de communication, d'administaration numérique etc.) dont la charge et la complexité excèdent le cadre habituel du volontariat, l'Association s'engage par dette; créances difficiles certes mais incontournables. Pour ces cas, l'Association est ouverte à toutes les formes d'aide pour éponger les coûts, nous encourageons les membres à s'impliquer activement en terme de donations ou d'appui à la recherche de partenariats pour aider KM-Kimya à tenir le coup.
