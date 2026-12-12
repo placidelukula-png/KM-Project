@@ -5089,16 +5089,16 @@ FAQ_PAGE = """
     <h2 id="chapitre11">11. Quand commence la couverture pour le membre actif ?</h2>
     <div class="pge">
         <p>
-        Comme prescrit dans le projet de Statuts et de ROI, la couverture d' un nouveau membre demarre seulement après une période de carence différenciée selon l'âge à l'adhésion (ou délai de probation) fixée à six (6) mois. Cette période est cruciale pour l'Association ; elle la met à l'abris d'adhésions opportunistes (tricherie courante appelée "asymetrie d'information" ou "selection adverse") qui, dans le contexte de KM-Kimya, consisterait à faire adhérer à l'Association, par exemple, un malade grave (en phase finale) juste avant son décès afin de lui faire bénéficier de l'aide financière sans avoir contribué à l'action du groupe. 
+        Comme prescrit dans les Statuts et le Reglèment Interieur, la couverture d' un nouveau membre demarre seulement après une période de carence (ou délai de probation) fixée à six (6) mois. Cette période est cruciale pour l'Association ; elle la met à l'abris d'adhésions opportunistes (tricherie courante appelée "asymetrie d'information" ou "selection adverse") qui, dans le contexte de KM-Kimya, consisterait à faire adhérer à l'Association, par exemple, un malade grave (en phase finale) juste avant son décès afin de lui faire bénéficier de l'aide financière sans avoir contribué à l'action du groupe. 
         </p>
     
         <p>
         Toutefois, deux exceptions existent
         <p> 
-        (1) pour les nouveaux membres inscrits durant la période 'pionnière' qui précède l'adoption officielle des Statuts et ROI en Assemblée Générale ; ce premier groupe n'est pas soumis à une période de probation (délai de carence) car ces restrictions n'existaient pas au moment de leur adhésion. Cette exception avait été solemnement actée à l'Assemblée Générale Constitutive. 
+        (1) pour les membres inscrits durant la période dite 'pionnière'; la périodequi précède l'adoption officielle des Statuts et RI en Assemblée Générale ; ce premier groupe n'est pas soumis à une période de probation (délai de carence) car ces restrictions n'existaient pas au moment de leur adhésion. Cette exception avait été solemnellement actée à l'Assemblée Générale Constitutive. 
         <p>
-        (2) la deuxième exception concerne les membres séniors agés de plus de 70 ans. Pour eux, la période probatoire est de 24 mois à cause de leur adhésion tardive. Cette différence s'explique par la nécessité de protéger l'équilibre financier de notre mécanisme de solidarité. Les membres plus âgés présentent un risque statistiquement plus élevé de décès à court terme, ce qui pourrait mettre en péril la capacité de l'association à fournir un soutien adéquat à tous ses membres en plus ils n'ont pas eu l'opportunité de contribuer pendant une période suffisante.
-            Ainsi. comme precisé dans le règlement intérieur, il faut noter que :
+        (2) la deuxième exception concerne la differenciation selon l'âge à l'adhésion des membres. Pour les séniors agés de 70 ans ou plus au moment de leur adhésion, la période probatoire est de 24 mois à cause de leur adhésion tardive. Cette disposition s'explique par la nécessité de protéger l'équilibre financier du mécanisme de solidarité. Les membres plus âgés présentent un risque statistiquement plus élevé de décès à court terme, ce qui pourrait mettre en péril la capacité de l'association à fournir un soutien adéquat à tous ses membres en plus ils n'ont pas eu l'opportunité de contribuer pendant une période suffisante.
+            Ainsi. comme precisé dans le règlement intérieur, ce qu'il faut noter est que :
         <ul>    
             <li> L'âge retenu est celui du membre à la date effective de son adhésion.</li>
             <li> Un membre admis avant 70 ans conserve sa période de carence initiale de 6 mois, même s'il atteint 70 ans pendant cette période.</li>
