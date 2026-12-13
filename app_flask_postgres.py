@@ -1878,7 +1878,7 @@ def statutes_update():
                 SET membershipdate = CURRENT_DATE,
                     membershipmode = 'senior',
                     currentstatute = 'probatoire'
-                WHERE balance >= %s AND (membershipdate = %s OR membershipdate IS NULL) AND (EXTRACT(YEAR FROM age(CURRENT_DATE, birthdate)) >= 70)
+                WHERE currentstatute NOT IN ('radié', 'suspendu') AND balance >= %s AND (membershipdate = %s OR membershipdate IS NULL) AND (EXTRACT(YEAR FROM age(CURRENT_DATE, birthdate)) >= 70)
             """, (C, limit_date))
             rows_updated = cur.rowcount
         
@@ -1887,7 +1887,7 @@ def statutes_update():
                 SET membershipdate = CURRENT_DATE,
                     membershipmode = 'ordinaire',
                     currentstatute = 'probatoire'
-                WHERE balance >= %s AND (membershipdate = %s OR membershipdate IS NULL) AND (EXTRACT(YEAR FROM age(CURRENT_DATE, birthdate)) < 70)
+                WHERE currentstatute NOT IN ('radié', 'suspendu') AND balance >= %s AND (membershipdate = %s OR membershipdate IS NULL) AND (EXTRACT(YEAR FROM age(CURRENT_DATE, birthdate)) < 70)
             """, (C, limit_date))
             rows_updated = rows_updated + cur.rowcount
 
@@ -1909,7 +1909,7 @@ def statutes_update():
                     
                     ELSE 'inactif'
                   END
-                WHERE membershipdate <> %s
+                WHERE currentstatute NOT IN ('radié', 'suspendu') AND membershipdate <> %s
             """, (CARENCE_MOIS, C, CARENCE_MOIS, C,limit_date))
             rows_updated = rows_updated + cur.rowcount
 
@@ -5095,7 +5095,7 @@ FAQ_PAGE = """
         <p>
         Toutefois, deux exceptions existent
         <p> 
-        (1) pour les membres inscrits durant la période dite 'pionnière'; la périodequi précède l'adoption officielle des Statuts et RI en Assemblée Générale ; ce premier groupe n'est pas soumis à une période de probation (délai de carence) car ces restrictions n'existaient pas au moment de leur adhésion. Cette exception avait été solemnellement actée à l'Assemblée Générale Constitutive. 
+        (1) pour les membres inscrits durant la période dite 'pionnière'; la période qui précède l'adoption officielle des Statuts et RI en Assemblée Générale ; ce premier groupe n'est pas soumis à une période de probation (délai de carence) car ces restrictions n'existaient pas au moment de leur adhésion. Cette exception avait été solemnellement actée à l'Assemblée Générale Constitutive. 
         <p>
         (2) la deuxième exception concerne la differenciation selon l'âge à l'adhésion des membres. Pour les séniors agés de 70 ans ou plus au moment de leur adhésion, la période probatoire est de 24 mois à cause de leur adhésion tardive. Cette disposition s'explique par la nécessité de protéger l'équilibre financier du mécanisme de solidarité. Les membres plus âgés présentent un risque statistiquement plus élevé de décès à court terme, ce qui pourrait mettre en péril la capacité de l'association à fournir un soutien adéquat à tous ses membres en plus ils n'ont pas eu l'opportunité de contribuer pendant une période suffisante.
             Ainsi. comme precisé dans le règlement intérieur, ce qu'il faut noter est que :
