@@ -1125,18 +1125,18 @@ def fetch_password_hash_and_statute_by_phone(phone: str):
 
 
 def insert_member(phone, membertype, mentor, lastname, firstname, birthdate_date, 
-                  currentstatute,updatedate, updateuser, beneficiaire, adresse, password_plain, membershipdate):
+                  currentstatute,updatedate, updateuser, beneficiaire, adresse, password_plain, membershipdate, membershipmode):
     pwd_hash = generate_password_hash(password_plain)
     with get_conn() as conn:
         with conn.cursor() as cur:
             cur.execute("""
                 INSERT INTO membres
                 (phone, membertype, mentor, lastname, firstname, birthdate,
-                 currentstatute, updatedate, updateuser,beneficiaire, adresse, password_hash, membershipdate)
+                 currentstatute, updatedate, updateuser,beneficiaire, adresse, password_hash, membershipdate,membershipmode)
                 VALUES
-                (%s,%s,%s,%s,%s,%s,%s,CURRENT_DATE,%s,%s,%s,%s,%s)
+                (%s,%s,%s,%s,%s,%s,%s,CURRENT_DATE,%s,%s,%s,%s,%s,%s)
             """, (phone, membertype, mentor, lastname, firstname, birthdate_date,
-                  'inactif',updateuser, beneficiaire, adresse, pwd_hash, membershipdate))
+                  'inactif',updateuser, beneficiaire, adresse, pwd_hash, membershipdate, membershipmode))
         conn.commit()
 
 def update_member(
@@ -1195,7 +1195,7 @@ def fetch_member_by_phone(phone: str):
     with get_conn() as conn:
         with conn.cursor() as cur:
             cur.execute("""
-                SELECT id, phone, membertype, mentor, lastname, firstname, birthdate,idtype, idpicture_url, currentstatute, balance, updatedate, updateuser, adresse, beneficiaire, membershipdate
+                SELECT id, phone, membertype, mentor, lastname, firstname, birthdate,idtype, idpicture_url, currentstatute, balance, updatedate, updateuser, adresse, beneficiaire, membershipdate, membershipmode
                 FROM membres
                 WHERE phone=%s
             """, (phone,))
