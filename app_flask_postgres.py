@@ -1077,7 +1077,7 @@ def create_member_minimal(cur, phone: str, firstname: str, lastname: str):
         (phone, membertype, mentor, lastname, firstname, birthdate, idtype, idpicture_url,
          currentstatute, updatedate, updateuser, password_hash, membershipdate, membershipmode)
         VALUES
-        (%s, %s, %s, %s, %s, %s, %s, NULL, %s, CURRENT_DATE, %s, %s, %s)
+        (%s, %s, %s, %s, %s, %s, %s, NULL, %s, CURRENT_DATE, %s, %s, %s, %s)
         ON CONFLICT (phone) DO NOTHING;
     """, (
         phone,
@@ -1087,10 +1087,13 @@ def create_member_minimal(cur, phone: str, firstname: str, lastname: str):
         firstname,
         default_birthdate,
         DEFAULT_IDTYPE,
+        " ",
         DEFAULT_STATUTE,
+        default_membershipdate,
         DEFAULT_UPDATEUSER,
         pwd_hash,
-        default_membershipdate
+        default_membershipdate,
+        "senior"  # membershipmode par défaut
     ))
     #log.info("Nouveau membre créé automatiquement: %s (%s %s)", phone, firstname, lastname)
 
