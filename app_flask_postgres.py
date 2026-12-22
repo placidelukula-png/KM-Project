@@ -1054,7 +1054,7 @@ def member_exists(cur, phone: str) -> bool:
 def create_member_minimal(cur, phone: str, firstname: str, lastname: str):
     """
     Crée un membre minimal si absent.
-    Important: ta table membres a des champs NOT NULL: mentor, birthdate, idtype, password_hash...
+    Important: la table membres a des champs NOT NULL: mentor, birthdate, idtype, password_hash...
     On met des valeurs par défaut cohérentes.
     """
     # Birthdate: valeur technique si inconnue (à ajuster si tu veux)
@@ -1074,27 +1074,46 @@ def create_member_minimal(cur, phone: str, firstname: str, lastname: str):
 
     cur.execute("""
         INSERT INTO membres
-        (phone, membertype, mentor, lastname, firstname, birthdate, idtype, idpicture_url,
-         currentstatute, updatedate, updateuser, password_hash, membershipdate, membershipmode)
+        (phone, membertype, lastname, firstname, birthdate, currentstatute, updatedate, updateuser, password_hash)
         VALUES
-        (%s, %s, %s, %s, %s, %s, %s, NULL, %s, CURRENT_DATE, %s, %s, %s, %s)
+        (%s, %s, %s, %s, %s, %s, CURRENT_DATE, %s, %s)
         ON CONFLICT (phone) DO NOTHING;
     """, (
         phone,
         DEFAULT_MEMBER_TYPE,
-        DEFAULT_MENTOR,
         lastname,
         firstname,
         default_birthdate,
-        DEFAULT_IDTYPE,
-        " ",
         DEFAULT_STATUTE,
-        default_membershipdate,
         DEFAULT_UPDATEUSER,
-        pwd_hash,
-        default_membershipdate,
-        "senior"  # membershipmode par défaut
+        pwd_hash
     ))
+
+
+    #cur.execute("""
+    #    INSERT INTO membres
+    #    (phone, membertype, mentor, lastname, firstname, birthdate, idtype, idpicture_url,
+    #     currentstatute, updatedate, updateuser, password_hash, membershipdate, membershipmode)
+    #    VALUES
+    #    (%s, %s, %s, %s, %s, %s, %s, NULL, %s, CURRENT_DATE, %s, %s, %s, %s)
+    #    ON CONFLICT (phone) DO NOTHING;
+    #""", (
+    #    phone,
+    #    DEFAULT_MEMBER_TYPE,
+    #    DEFAULT_MENTOR,
+    #    lastname,
+    #    firstname,
+    #    default_birthdate,
+    #    DEFAULT_IDTYPE,
+    #    " ",
+    #    DEFAULT_STATUTE,
+    #    default_membershipdate,
+    #    DEFAULT_UPDATEUSER,
+    #    pwd_hash,
+    #    default_membershipdate,
+    #    "senior"  # membershipmode par défaut
+    #))
+
     #log.info("Nouveau membre créé automatiquement: %s (%s %s)", phone, firstname, lastname)
 
 def fetch_all_members_id():
